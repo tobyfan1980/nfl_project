@@ -1294,5 +1294,133 @@
     "winner": "home",
     "picked": "away",
     "correct": false
+  },
+  "2026-W12-lar-gb": {
+    "season": 2026,
+    "week": 12,
+    "final": "26-13",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W12-det-chi": {
+    "season": 2026,
+    "week": 12,
+    "final": "35-39",
+    "winner": "away",
+    "picked": "home",
+    "correct": false
+  },
+  "2026-W12-dal-phi": {
+    "season": 2026,
+    "week": 12,
+    "final": "38-39",
+    "winner": "away",
+    "picked": "home",
+    "correct": false
+  },
+  "2026-W12-buf-kc": {
+    "season": 2026,
+    "week": 12,
+    "final": "13-10",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W12-pit-den": {
+    "season": 2026,
+    "week": 12,
+    "final": "27-5",
+    "winner": "home",
+    "picked": "away",
+    "correct": false
+  },
+  "2026-W12-cin-no": {
+    "season": 2026,
+    "week": 12,
+    "final": "19-9",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W12-hou-bal": {
+    "season": 2026,
+    "week": 12,
+    "final": "26-23",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W12-ind-nyg": {
+    "season": 2026,
+    "week": 12,
+    "final": "30-34",
+    "winner": "away",
+    "picked": "away",
+    "correct": true
+  },
+  "2026-W12-jax-ten": {
+    "season": 2026,
+    "week": 12,
+    "final": "37-20",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W12-mia-nyj": {
+    "season": 2026,
+    "week": 12,
+    "final": "12-23",
+    "winner": "away",
+    "picked": "home",
+    "correct": false
+  },
+  "2026-W12-min-atl": {
+    "season": 2026,
+    "week": 12,
+    "final": "28-14",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W12-lac-ne": {
+    "season": 2026,
+    "week": 12,
+    "final": "10-35",
+    "winner": "away",
+    "picked": "away",
+    "correct": true
+  },
+  "2026-W12-ari-wsh": {
+    "season": 2026,
+    "week": 12,
+    "final": "17-27",
+    "winner": "away",
+    "picked": "away",
+    "correct": true
+  },
+  "2026-W12-sf-sea": {
+    "season": 2026,
+    "week": 12,
+    "final": "20-17",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W12-cle-lv": {
+    "season": 2026,
+    "week": 12,
+    "final": "13-16",
+    "winner": "away",
+    "picked": "home",
+    "correct": false
+  },
+  "2026-W12-tb-car": {
+    "season": 2026,
+    "week": 12,
+    "final": "20-38",
+    "winner": "away",
+    "picked": "home",
+    "correct": false
   }
 }

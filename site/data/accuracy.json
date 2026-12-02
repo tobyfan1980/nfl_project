@@ -54,12 +54,21 @@
       "cumulative_correct": 53,
       "cumulative_total": 84,
       "cumulative_pct": 0.631
+    },
+    {
+      "week": 12,
+      "correct": 10,
+      "total": 16,
+      "pct": 0.625,
+      "cumulative_correct": 63,
+      "cumulative_total": 100,
+      "cumulative_pct": 0.63
     }
   ],
   "overall": {
-    "correct": 53,
-    "total": 84,
-    "pct": 0.631,
-    "record": "53-31"
+    "correct": 63,
+    "total": 100,
+    "pct": 0.63,
+    "record": "63-37"
   }
 }
