@@ -1422,5 +1422,117 @@
     "winner": "away",
     "picked": "home",
     "correct": false
+  },
+  "2026-W13-lar-kc": {
+    "season": 2026,
+    "week": 13,
+    "final": "10-17",
+    "winner": "away",
+    "picked": "home",
+    "correct": false
+  },
+  "2026-W13-atl-det": {
+    "season": 2026,
+    "week": 13,
+    "final": "12-20",
+    "winner": "away",
+    "picked": "away",
+    "correct": true
+  },
+  "2026-W13-chi-jax": {
+    "season": 2026,
+    "week": 13,
+    "final": "27-9",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W13-cle-cin": {
+    "season": 2026,
+    "week": 13,
+    "final": "27-10",
+    "winner": "home",
+    "picked": "away",
+    "correct": false
+  },
+  "2026-W13-no-gb": {
+    "season": 2026,
+    "week": 13,
+    "final": "20-33",
+    "winner": "away",
+    "picked": "away",
+    "correct": true
+  },
+  "2026-W13-nyg-sf": {
+    "season": 2026,
+    "week": 13,
+    "final": "23-33",
+    "winner": "away",
+    "picked": "home",
+    "correct": false
+  },
+  "2026-W13-tb-lac": {
+    "season": 2026,
+    "week": 13,
+    "final": "20-12",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W13-ten-wsh": {
+    "season": 2026,
+    "week": 13,
+    "final": "27-20",
+    "winner": "home",
+    "picked": "away",
+    "correct": false
+  },
+  "2026-W13-ari-phi": {
+    "season": 2026,
+    "week": 13,
+    "final": "39-38",
+    "winner": "home",
+    "picked": "away",
+    "correct": false
+  },
+  "2026-W13-den-mia": {
+    "season": 2026,
+    "week": 13,
+    "final": "41-10",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W13-min-car": {
+    "season": 2026,
+    "week": 13,
+    "final": "30-17",
+    "winner": "home",
+    "picked": "away",
+    "correct": false
+  },
+  "2026-W13-ne-buf": {
+    "season": 2026,
+    "week": 13,
+    "final": "26-24",
+    "winner": "home",
+    "picked": "away",
+    "correct": false
+  },
+  "2026-W13-pit-hou": {
+    "season": 2026,
+    "week": 13,
+    "final": "13-10",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W13-sea-dal": {
+    "season": 2026,
+    "week": 13,
+    "final": "36-10",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
   }
 }
