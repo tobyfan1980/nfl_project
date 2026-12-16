@@ -1534,5 +1534,125 @@
     "winner": "home",
     "picked": "home",
     "correct": true
+  },
+  "2026-W14-ne-min": {
+    "season": 2026,
+    "week": 14,
+    "final": "9-10",
+    "winner": "away",
+    "picked": "home",
+    "correct": false
+  },
+  "2026-W14-bal-tb": {
+    "season": 2026,
+    "week": 14,
+    "final": "32-33",
+    "winner": "away",
+    "picked": "away",
+    "correct": true
+  },
+  "2026-W14-car-no": {
+    "season": 2026,
+    "week": 14,
+    "final": "52-35",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W14-cin-kc": {
+    "season": 2026,
+    "week": 14,
+    "final": "30-20",
+    "winner": "home",
+    "picked": "away",
+    "correct": false
+  },
+  "2026-W14-cle-atl": {
+    "season": 2026,
+    "week": 14,
+    "final": "27-13",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W14-det-ten": {
+    "season": 2026,
+    "week": 14,
+    "final": "31-24",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W14-mia-chi": {
+    "season": 2026,
+    "week": 14,
+    "final": "23-29",
+    "winner": "away",
+    "picked": "away",
+    "correct": true
+  },
+  "2026-W14-nyj-den": {
+    "season": 2026,
+    "week": 14,
+    "final": "22-24",
+    "winner": "away",
+    "picked": "away",
+    "correct": true
+  },
+  "2026-W14-phi-ind": {
+    "season": 2026,
+    "week": 14,
+    "final": "0-27",
+    "winner": "away",
+    "picked": "home",
+    "correct": false
+  },
+  "2026-W14-wsh-hou": {
+    "season": 2026,
+    "week": 14,
+    "final": "22-19",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W14-lv-lac": {
+    "season": 2026,
+    "week": 14,
+    "final": "18-41",
+    "winner": "away",
+    "picked": "home",
+    "correct": false
+  },
+  "2026-W14-sea-nyg": {
+    "season": 2026,
+    "week": 14,
+    "final": "38-10",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W14-sf-lar": {
+    "season": 2026,
+    "week": 14,
+    "final": "27-12",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W14-gb-buf": {
+    "season": 2026,
+    "week": 14,
+    "final": "37-40",
+    "winner": "away",
+    "picked": "away",
+    "correct": true
+  },
+  "2026-W14-jax-pit": {
+    "season": 2026,
+    "week": 14,
+    "final": "27-9",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
   }
 }
