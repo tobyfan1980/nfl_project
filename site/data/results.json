@@ -1654,5 +1654,125 @@
     "winner": "home",
     "picked": "home",
     "correct": true
+  },
+  "2026-W15-lac-sf": {
+    "season": 2026,
+    "week": 15,
+    "final": "21-31",
+    "winner": "away",
+    "picked": "away",
+    "correct": true
+  },
+  "2026-W15-phi-sea": {
+    "season": 2026,
+    "week": 15,
+    "final": "17-25",
+    "winner": "away",
+    "picked": "away",
+    "correct": true
+  },
+  "2026-W15-buf-chi": {
+    "season": 2026,
+    "week": 15,
+    "final": "34-28",
+    "winner": "home",
+    "picked": "away",
+    "correct": false
+  },
+  "2026-W15-car-cin": {
+    "season": 2026,
+    "week": 15,
+    "final": "45-20",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W15-gb-mia": {
+    "season": 2026,
+    "week": 15,
+    "final": "28-7",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W15-hou-jax": {
+    "season": 2026,
+    "week": 15,
+    "final": "10-16",
+    "winner": "away",
+    "picked": "away",
+    "correct": true
+  },
+  "2026-W15-nyg-cle": {
+    "season": 2026,
+    "week": 15,
+    "final": "21-13",
+    "winner": "home",
+    "picked": "away",
+    "correct": false
+  },
+  "2026-W15-tb-no": {
+    "season": 2026,
+    "week": 15,
+    "final": "20-32",
+    "winner": "away",
+    "picked": "home",
+    "correct": false
+  },
+  "2026-W15-ten-ind": {
+    "season": 2026,
+    "week": 15,
+    "final": "20-14",
+    "winner": "home",
+    "picked": "away",
+    "correct": false
+  },
+  "2026-W15-wsh-atl": {
+    "season": 2026,
+    "week": 15,
+    "final": "21-22",
+    "winner": "away",
+    "picked": "home",
+    "correct": false
+  },
+  "2026-W15-ari-nyj": {
+    "season": 2026,
+    "week": 15,
+    "final": "14-35",
+    "winner": "away",
+    "picked": "away",
+    "correct": true
+  },
+  "2026-W15-lar-dal": {
+    "season": 2026,
+    "week": 15,
+    "final": "30-23",
+    "winner": "home",
+    "picked": "home",
+    "correct": true
+  },
+  "2026-W15-lv-den": {
+    "season": 2026,
+    "week": 15,
+    "final": "30-31",
+    "winner": "away",
+    "picked": "away",
+    "correct": true
+  },
+  "2026-W15-min-det": {
+    "season": 2026,
+    "week": 15,
+    "final": "24-27",
+    "winner": "away",
+    "picked": "home",
+    "correct": false
+  },
+  "2026-W15-kc-ne": {
+    "season": 2026,
+    "week": 15,
+    "final": "20-23",
+    "winner": "away",
+    "picked": "home",
+    "correct": false
   }
 }
