@@ -1,0 +1,1447 @@
+{
+  "season": 2026,
+  "week": 17,
+  "generated_at": "2026-12-30T06:40:52Z",
+  "games": [
+    {
+      "id": "2026-W17-cin-bal",
+      "kickoff_utc": "2027-01-01T01:15:00Z",
+      "home": {
+        "team": "Cincinnati Bengals",
+        "slug": "cin",
+        "record": "10-5",
+        "streak": "W1"
+      },
+      "away": {
+        "team": "Baltimore Ravens",
+        "slug": "bal",
+        "record": "5-9",
+        "streak": "W1"
+      },
+      "prediction": {
+        "home_win_prob": 0.7442,
+        "away_win_prob": 0.2558,
+        "favored": "home",
+        "home_last5_win_rate": 0.6,
+        "away_last5_win_rate": 0.2,
+        "diff": 0.4,
+        "model": "logistic_v1 (0.3271 + 1.8526 * diff)"
+      },
+      "odds": null,
+      "last5_home": [
+        {
+          "opponent": "ind",
+          "result": "W",
+          "score": "41-23",
+          "home_away": "away"
+        },
+        {
+          "opponent": "car",
+          "result": "L",
+          "score": "20-45",
+          "home_away": "away"
+        },
+        {
+          "opponent": "kc",
+          "result": "W",
+          "score": "30-20",
+          "home_away": "home"
+        },
+        {
+          "opponent": "cle",
+          "result": "L",
+          "score": "10-27",
+          "home_away": "away"
+        },
+        {
+          "opponent": "no",
+          "result": "W",
+          "score": "19-9",
+          "home_away": "home"
+        }
+      ],
+      "last5_away": [
+        {
+          "opponent": "cle",
+          "result": "W",
+          "score": "23-20",
+          "home_away": "home"
+        },
+        {
+          "opponent": "tb",
+          "result": "L",
+          "score": "32-33",
+          "home_away": "home"
+        },
+        {
+          "opponent": "hou",
+          "result": "L",
+          "score": "23-26",
+          "home_away": "away"
+        },
+        {
+          "opponent": "car",
+          "result": "L",
+          "score": "33-35",
+          "home_away": "away"
+        },
+        {
+          "opponent": "lac",
+          "result": "L",
+          "score": "20-23",
+          "home_away": "home"
+        }
+      ]
+    },
+    {
+      "id": "2026-W17-jax-wsh",
+      "kickoff_utc": "2027-01-02T21:30:00Z",
+      "home": {
+        "team": "Jacksonville Jaguars",
+        "slug": "jax",
+        "record": "11-4",
+        "streak": "W3"
+      },
+      "away": {
+        "team": "Washington Commanders",
+        "slug": "wsh",
+        "record": "7-7",
+        "streak": "W1"
+      },
+      "prediction": {
+        "home_win_prob": 0.6677,
+        "away_win_prob": 0.3323,
+        "favored": "home",
+        "home_last5_win_rate": 0.8,
+        "away_last5_win_rate": 0.6,
+        "diff": 0.2,
+        "model": "logistic_v1 (0.3271 + 1.8526 * diff)"
+      },
+      "odds": null,
+      "last5_home": [
+        {
+          "opponent": "dal",
+          "result": "W",
+          "score": "30-24",
+          "home_away": "away"
+        },
+        {
+          "opponent": "hou",
+          "result": "W",
+          "score": "16-10",
+          "home_away": "away"
+        },
+        {
+          "opponent": "pit",
+          "result": "W",
+          "score": "27-9",
+          "home_away": "home"
+        },
+        {
+          "opponent": "chi",
+          "result": "L",
+          "score": "9-27",
+          "home_away": "away"
+        },
+        {
+          "opponent": "ten",
+          "result": "W",
+          "score": "37-20",
+          "home_away": "home"
+        }
+      ],
+      "last5_away": [
+        {
+          "opponent": "min",
+          "result": "W",
+          "score": "17-10",
+          "home_away": "away"
+        },
+        {
+          "opponent": "atl",
+          "result": "L",
+          "score": "21-22",
+          "home_away": "home"
+        },
+        {
+          "opponent": "hou",
+          "result": "W",
+          "score": "22-19",
+          "home_away": "home"
+        },
+        {
+          "opponent": "ten",
+          "result": "L",
+          "score": "20-27",
+          "home_away": "away"
+        },
+        {
+          "opponent": "ari",
+          "result": "W",
+          "score": "27-17",
+          "home_away": "away"
+        }
+      ]
+    },
+    {
+      "id": "2026-W17-lac-kc",
+      "kickoff_utc": "2027-01-03T01:00:00Z",
+      "home": {
+        "team": "Los Angeles Chargers",
+        "slug": "lac",
+        "record": "3-12",
+        "streak": "W1"
+      },
+      "away": {
+        "team": "Kansas City Chiefs",
+        "slug": "kc",
+        "record": "10-5",
+        "streak": "W1"
+      },
+      "prediction": {
+        "home_win_prob": 0.5811,
+        "away_win_prob": 0.4189,
+        "favored": "home",
+        "home_last5_win_rate": 0.4,
+        "away_last5_win_rate": 0.4,
+        "diff": 0.0,
+        "model": "logistic_v1 (0.3271 + 1.8526 * diff)"
+      },
+      "odds": null,
+      "last5_home": [
+        {
+          "opponent": "mia",
+          "result": "W",
+          "score": "22-20",
+          "home_away": "away"
+        },
+        {
+          "opponent": "sf",
+          "result": "L",
+          "score": "21-31",
+          "home_away": "home"
+        },
+        {
+          "opponent": "lv",
+          "result": "W",
+          "score": "41-18",
+          "home_away": "away"
+        },
+        {
+          "opponent": "tb",
+          "result": "L",
+          "score": "12-20",
+          "home_away": "away"
+        },
+        {
+          "opponent": "ne",
+          "result": "L",
+          "score": "10-35",
+          "home_away": "home"
+        }
+      ],
+      "last5_away": [
+        {
+          "opponent": "sf",
+          "result": "W",
+          "score": "20-9",
+          "home_away": "home"
+        },
+        {
+          "opponent": "ne",
+          "result": "L",
+          "score": "20-23",
+          "home_away": "home"
+        },
+        {
+          "opponent": "cin",
+          "result": "L",
+          "score": "20-30",
+          "home_away": "away"
+        },
+        {
+          "opponent": "lar",
+          "result": "W",
+          "score": "17-10",
+          "home_away": "away"
+        },
+        {
+          "opponent": "buf",
+          "result": "L",
+          "score": "10-13",
+          "home_away": "away"
+        }
+      ]
+    },
+    {
+      "id": "2026-W17-atl-no",
+      "kickoff_utc": "2027-01-03T18:00:00Z",
+      "home": {
+        "team": "Atlanta Falcons",
+        "slug": "atl",
+        "record": "4-11",
+        "streak": "L1"
+      },
+      "away": {
+        "team": "New Orleans Saints",
+        "slug": "no",
+        "record": "5-10",
+        "streak": "W2"
+      },
+      "prediction": {
+        "home_win_prob": 0.4891,
+        "away_win_prob": 0.5109,
+        "favored": "away",
+        "home_last5_win_rate": 0.2,
+        "away_last5_win_rate": 0.4,
+        "diff": -0.2,
+        "model": "logistic_v1 (0.3271 + 1.8526 * diff)"
+      },
+      "odds": null,
+      "last5_home": [
+        {
+          "opponent": "tb",
+          "result": "L",
+          "score": "9-26",
+          "home_away": "home"
+        },
+        {
+          "opponent": "wsh",
+          "result": "W",
+          "score": "22-21",
+          "home_away": "away"
+        },
+        {
+          "opponent": "cle",
+          "result": "L",
+          "score": "13-27",
+          "home_away": "away"
+        },
+        {
+          "opponent": "det",
+          "result": "L",
+          "score": "12-20",
+          "home_away": "home"
+        },
+        {
+          "opponent": "min",
+          "result": "L",
+          "score": "14-28",
+          "home_away": "away"
+        }
+      ],
+      "last5_away": [
+        {
+          "opponent": "ari",
+          "result": "W",
+          "score": "41-16",
+          "home_away": "home"
+        },
+        {
+          "opponent": "tb",
+          "result": "W",
+          "score": "32-20",
+          "home_away": "away"
+        },
+        {
+          "opponent": "car",
+          "result": "L",
+          "score": "35-52",
+          "home_away": "away"
+        },
+        {
+          "opponent": "gb",
+          "result": "L",
+          "score": "20-33",
+          "home_away": "home"
+        },
+        {
+          "opponent": "cin",
+          "result": "L",
+          "score": "9-19",
+          "home_away": "away"
+        }
+      ]
+    },
+    {
+      "id": "2026-W17-car-sea",
+      "kickoff_utc": "2027-01-03T18:00:00Z",
+      "home": {
+        "team": "Carolina Panthers",
+        "slug": "car",
+        "record": "9-6",
+        "streak": "W3"
+      },
+      "away": {
+        "team": "Seattle Seahawks",
+        "slug": "sea",
+        "record": "10-5",
+        "streak": "W4"
+      },
+      "prediction": {
+        "home_win_prob": 0.5811,
+        "away_win_prob": 0.4189,
+        "favored": "home",
+        "home_last5_win_rate": 0.8,
+        "away_last5_win_rate": 0.8,
+        "diff": 0.0,
+        "model": "logistic_v1 (0.3271 + 1.8526 * diff)"
+      },
+      "odds": null,
+      "last5_home": [
+        {
+          "opponent": "pit",
+          "result": "W",
+          "score": "16-6",
+          "home_away": "away"
+        },
+        {
+          "opponent": "cin",
+          "result": "W",
+          "score": "45-20",
+          "home_away": "home"
+        },
+        {
+          "opponent": "no",
+          "result": "W",
+          "score": "52-35",
+          "home_away": "home"
+        },
+        {
+          "opponent": "min",
+          "result": "L",
+          "score": "17-30",
+          "home_away": "away"
+        },
+        {
+          "opponent": "tb",
+          "result": "W",
+          "score": "38-20",
+          "home_away": "away"
+        }
+      ],
+      "last5_away": [
+        {
+          "opponent": "lar",
+          "result": "W",
+          "score": "20-13",
+          "home_away": "home"
+        },
+        {
+          "opponent": "phi",
+          "result": "W",
+          "score": "25-17",
+          "home_away": "away"
+        },
+        {
+          "opponent": "nyg",
+          "result": "W",
+          "score": "38-10",
+          "home_away": "home"
+        },
+        {
+          "opponent": "dal",
+          "result": "W",
+          "score": "36-10",
+          "home_away": "home"
+        },
+        {
+          "opponent": "sf",
+          "result": "L",
+          "score": "17-20",
+          "home_away": "away"
+        }
+      ]
+    },
+    {
+      "id": "2026-W17-cle-ind",
+      "kickoff_utc": "2027-01-03T18:00:00Z",
+      "home": {
+        "team": "Cleveland Browns",
+        "slug": "cle",
+        "record": "8-7",
+        "streak": "L2"
+      },
+      "away": {
+        "team": "Indianapolis Colts",
+        "slug": "ind",
+        "record": "4-11",
+        "streak": "L2"
+      },
+      "prediction": {
+        "home_win_prob": 0.6677,
+        "away_win_prob": 0.3323,
+        "favored": "home",
+        "home_last5_win_rate": 0.4,
+        "away_last5_win_rate": 0.2,
+        "diff": 0.2,
+        "model": "logistic_v1 (0.3271 + 1.8526 * diff)"
+      },
+      "odds": null,
+      "last5_home": [
+        {
+          "opponent": "bal",
+          "result": "L",
+          "score": "20-23",
+          "home_away": "away"
+        },
+        {
+          "opponent": "nyg",
+          "result": "L",
+          "score": "13-21",
+          "home_away": "away"
+        },
+        {
+          "opponent": "atl",
+          "result": "W",
+          "score": "27-13",
+          "home_away": "home"
+        },
+        {
+          "opponent": "cin",
+          "result": "W",
+          "score": "27-10",
+          "home_away": "home"
+        },
+        {
+          "opponent": "lv",
+          "result": "L",
+          "score": "13-16",
+          "home_away": "home"
+        }
+      ],
+      "last5_away": [
+        {
+          "opponent": "cin",
+          "result": "L",
+          "score": "23-41",
+          "home_away": "home"
+        },
+        {
+          "opponent": "ten",
+          "result": "L",
+          "score": "14-20",
+          "home_away": "away"
+        },
+        {
+          "opponent": "phi",
+          "result": "W",
+          "score": "27-0",
+          "home_away": "away"
+        },
+        {
+          "opponent": "nyg",
+          "result": "L",
+          "score": "30-34",
+          "home_away": "home"
+        },
+        {
+          "opponent": "hou",
+          "result": "L",
+          "score": "3-26",
+          "home_away": "away"
+        }
+      ]
+    },
+    {
+      "id": "2026-W17-dal-nyg",
+      "kickoff_utc": "2027-01-03T18:00:00Z",
+      "home": {
+        "team": "Dallas Cowboys",
+        "slug": "dal",
+        "record": "5-10",
+        "streak": "L4"
+      },
+      "away": {
+        "team": "New York Giants",
+        "slug": "nyg",
+        "record": "8-6",
+        "streak": "L1"
+      },
+      "prediction": {
+        "home_win_prob": 0.4891,
+        "away_win_prob": 0.5109,
+        "favored": "away",
+        "home_last5_win_rate": 0.2,
+        "away_last5_win_rate": 0.4,
+        "diff": -0.2,
+        "model": "logistic_v1 (0.3271 + 1.8526 * diff)"
+      },
+      "odds": null,
+      "last5_home": [
+        {
+          "opponent": "jax",
+          "result": "L",
+          "score": "24-30",
+          "home_away": "home"
+        },
+        {
+          "opponent": "lar",
+          "result": "L",
+          "score": "23-30",
+          "home_away": "away"
+        },
+        {
+          "opponent": "sea",
+          "result": "L",
+          "score": "10-36",
+          "home_away": "away"
+        },
+        {
+          "opponent": "phi",
+          "result": "L",
+          "score": "38-39",
+          "home_away": "home"
+        },
+        {
+          "opponent": "ten",
+          "result": "W",
+          "score": "51-30",
+          "home_away": "home"
+        }
+      ],
+      "last5_away": [
+        {
+          "opponent": "det",
+          "result": "L",
+          "score": "10-17",
+          "home_away": "away"
+        },
+        {
+          "opponent": "cle",
+          "result": "W",
+          "score": "21-13",
+          "home_away": "home"
+        },
+        {
+          "opponent": "sea",
+          "result": "L",
+          "score": "10-38",
+          "home_away": "away"
+        },
+        {
+          "opponent": "sf",
+          "result": "L",
+          "score": "23-33",
+          "home_away": "home"
+        },
+        {
+          "opponent": "ind",
+          "result": "W",
+          "score": "34-30",
+          "home_away": "away"
+        }
+      ]
+    },
+    {
+      "id": "2026-W17-mia-buf",
+      "kickoff_utc": "2027-01-03T18:00:00Z",
+      "home": {
+        "team": "Miami Dolphins",
+        "slug": "mia",
+        "record": "1-14",
+        "streak": "L9"
+      },
+      "away": {
+        "team": "Buffalo Bills",
+        "slug": "buf",
+        "record": "13-2",
+        "streak": "W3"
+      },
+      "prediction": {
+        "home_win_prob": 0.2396,
+        "away_win_prob": 0.7604,
+        "favored": "away",
+        "home_last5_win_rate": 0.0,
+        "away_last5_win_rate": 0.8,
+        "diff": -0.8,
+        "model": "logistic_v1 (0.3271 + 1.8526 * diff)"
+      },
+      "odds": null,
+      "last5_home": [
+        {
+          "opponent": "lac",
+          "result": "L",
+          "score": "20-22",
+          "home_away": "home"
+        },
+        {
+          "opponent": "gb",
+          "result": "L",
+          "score": "7-28",
+          "home_away": "away"
+        },
+        {
+          "opponent": "chi",
+          "result": "L",
+          "score": "23-29",
+          "home_away": "home"
+        },
+        {
+          "opponent": "den",
+          "result": "L",
+          "score": "10-41",
+          "home_away": "away"
+        },
+        {
+          "opponent": "nyj",
+          "result": "L",
+          "score": "12-23",
+          "home_away": "home"
+        }
+      ],
+      "last5_away": [
+        {
+          "opponent": "den",
+          "result": "W",
+          "score": "24-20",
+          "home_away": "away"
+        },
+        {
+          "opponent": "chi",
+          "result": "W",
+          "score": "34-28",
+          "home_away": "home"
+        },
+        {
+          "opponent": "gb",
+          "result": "W",
+          "score": "40-37",
+          "home_away": "away"
+        },
+        {
+          "opponent": "ne",
+          "result": "L",
+          "score": "24-26",
+          "home_away": "away"
+        },
+        {
+          "opponent": "kc",
+          "result": "W",
+          "score": "13-10",
+          "home_away": "home"
+        }
+      ]
+    },
+    {
+      "id": "2026-W17-nyj-min",
+      "kickoff_utc": "2027-01-03T18:00:00Z",
+      "home": {
+        "team": "New York Jets",
+        "slug": "nyj",
+        "record": "6-9",
+        "streak": "W2"
+      },
+      "away": {
+        "team": "Minnesota Vikings",
+        "slug": "min",
+        "record": "10-5",
+        "streak": "L2"
+      },
+      "prediction": {
+        "home_win_prob": 0.6677,
+        "away_win_prob": 0.3323,
+        "favored": "home",
+        "home_last5_win_rate": 0.8,
+        "away_last5_win_rate": 0.6,
+        "diff": 0.2,
+        "model": "logistic_v1 (0.3271 + 1.8526 * diff)"
+      },
+      "odds": null,
+      "last5_home": [
+        {
+          "opponent": "ne",
+          "result": "W",
+          "score": "34-0",
+          "home_away": "home"
+        },
+        {
+          "opponent": "ari",
+          "result": "W",
+          "score": "35-14",
+          "home_away": "away"
+        },
+        {
+          "opponent": "den",
+          "result": "L",
+          "score": "22-24",
+          "home_away": "home"
+        },
+        {
+          "opponent": "mia",
+          "result": "W",
+          "score": "23-12",
+          "home_away": "away"
+        },
+        {
+          "opponent": "lac",
+          "result": "W",
+          "score": "27-24",
+          "home_away": "away"
+        }
+      ],
+      "last5_away": [
+        {
+          "opponent": "wsh",
+          "result": "L",
+          "score": "10-17",
+          "home_away": "home"
+        },
+        {
+          "opponent": "det",
+          "result": "L",
+          "score": "24-27",
+          "home_away": "home"
+        },
+        {
+          "opponent": "ne",
+          "result": "W",
+          "score": "10-9",
+          "home_away": "away"
+        },
+        {
+          "opponent": "car",
+          "result": "W",
+          "score": "30-17",
+          "home_away": "home"
+        },
+        {
+          "opponent": "atl",
+          "result": "W",
+          "score": "28-14",
+          "home_away": "home"
+        }
+      ]
+    },
+    {
+      "id": "2026-W17-tb-lar",
+      "kickoff_utc": "2027-01-03T18:00:00Z",
+      "home": {
+        "team": "Tampa Bay Buccaneers",
+        "slug": "tb",
+        "record": "6-9",
+        "streak": "W1"
+      },
+      "away": {
+        "team": "Los Angeles Rams",
+        "slug": "lar",
+        "record": "8-7",
+        "streak": "L1"
+      },
+      "prediction": {
+        "home_win_prob": 0.6677,
+        "away_win_prob": 0.3323,
+        "favored": "home",
+        "home_last5_win_rate": 0.6,
+        "away_last5_win_rate": 0.4,
+        "diff": 0.2,
+        "model": "logistic_v1 (0.3271 + 1.8526 * diff)"
+      },
+      "odds": null,
+      "last5_home": [
+        {
+          "opponent": "atl",
+          "result": "W",
+          "score": "26-9",
+          "home_away": "away"
+        },
+        {
+          "opponent": "no",
+          "result": "L",
+          "score": "20-32",
+          "home_away": "home"
+        },
+        {
+          "opponent": "bal",
+          "result": "W",
+          "score": "33-32",
+          "home_away": "away"
+        },
+        {
+          "opponent": "lac",
+          "result": "W",
+          "score": "20-12",
+          "home_away": "home"
+        },
+        {
+          "opponent": "car",
+          "result": "L",
+          "score": "20-38",
+          "home_away": "home"
+        }
+      ],
+      "last5_away": [
+        {
+          "opponent": "sea",
+          "result": "L",
+          "score": "13-20",
+          "home_away": "away"
+        },
+        {
+          "opponent": "dal",
+          "result": "W",
+          "score": "30-23",
+          "home_away": "home"
+        },
+        {
+          "opponent": "sf",
+          "result": "L",
+          "score": "12-27",
+          "home_away": "away"
+        },
+        {
+          "opponent": "kc",
+          "result": "L",
+          "score": "10-17",
+          "home_away": "home"
+        },
+        {
+          "opponent": "gb",
+          "result": "W",
+          "score": "26-13",
+          "home_away": "home"
+        }
+      ]
+    },
+    {
+      "id": "2026-W17-ten-pit",
+      "kickoff_utc": "2027-01-03T18:00:00Z",
+      "home": {
+        "team": "Tennessee Titans",
+        "slug": "ten",
+        "record": "3-12",
+        "streak": "L1"
+      },
+      "away": {
+        "team": "Pittsburgh Steelers",
+        "slug": "pit",
+        "record": "8-6",
+        "streak": "L2"
+      },
+      "prediction": {
+        "home_win_prob": 0.5811,
+        "away_win_prob": 0.4189,
+        "favored": "home",
+        "home_last5_win_rate": 0.4,
+        "away_last5_win_rate": 0.4,
+        "diff": 0.0,
+        "model": "logistic_v1 (0.3271 + 1.8526 * diff)"
+      },
+      "odds": null,
+      "last5_home": [
+        {
+          "opponent": "lv",
+          "result": "L",
+          "score": "10-16",
+          "home_away": "away"
+        },
+        {
+          "opponent": "ind",
+          "result": "W",
+          "score": "20-14",
+          "home_away": "home"
+        },
+        {
+          "opponent": "det",
+          "result": "L",
+          "score": "24-31",
+          "home_away": "away"
+        },
+        {
+          "opponent": "wsh",
+          "result": "W",
+          "score": "27-20",
+          "home_away": "home"
+        },
+        {
+          "opponent": "jax",
+          "result": "L",
+          "score": "20-37",
+          "home_away": "away"
+        }
+      ],
+      "last5_away": [
+        {
+          "opponent": "car",
+          "result": "L",
+          "score": "6-16",
+          "home_away": "home"
+        },
+        {
+          "opponent": "jax",
+          "result": "L",
+          "score": "9-27",
+          "home_away": "away"
+        },
+        {
+          "opponent": "hou",
+          "result": "W",
+          "score": "13-10",
+          "home_away": "home"
+        },
+        {
+          "opponent": "den",
+          "result": "W",
+          "score": "27-5",
+          "home_away": "home"
+        },
+        {
+          "opponent": "phi",
+          "result": "L",
+          "score": "16-19",
+          "home_away": "away"
+        }
+      ]
+    },
+    {
+      "id": "2026-W17-ari-lv",
+      "kickoff_utc": "2027-01-03T21:05:00Z",
+      "home": {
+        "team": "Arizona Cardinals",
+        "slug": "ari",
+        "record": "4-11",
+        "streak": "L2"
+      },
+      "away": {
+        "team": "Las Vegas Raiders",
+        "slug": "lv",
+        "record": "6-9",
+        "streak": "W1"
+      },
+      "prediction": {
+        "home_win_prob": 0.4891,
+        "away_win_prob": 0.5109,
+        "favored": "away",
+        "home_last5_win_rate": 0.2,
+        "away_last5_win_rate": 0.4,
+        "diff": -0.2,
+        "model": "logistic_v1 (0.3271 + 1.8526 * diff)"
+      },
+      "odds": null,
+      "last5_home": [
+        {
+          "opponent": "no",
+          "result": "L",
+          "score": "16-41",
+          "home_away": "away"
+        },
+        {
+          "opponent": "nyj",
+          "result": "L",
+          "score": "14-35",
+          "home_away": "home"
+        },
+        {
+          "opponent": "phi",
+          "result": "W",
+          "score": "39-38",
+          "home_away": "home"
+        },
+        {
+          "opponent": "wsh",
+          "result": "L",
+          "score": "17-27",
+          "home_away": "home"
+        },
+        {
+          "opponent": "kc",
+          "result": "L",
+          "score": "7-34",
+          "home_away": "away"
+        }
+      ],
+      "last5_away": [
+        {
+          "opponent": "ten",
+          "result": "W",
+          "score": "16-10",
+          "home_away": "home"
+        },
+        {
+          "opponent": "den",
+          "result": "L",
+          "score": "30-31",
+          "home_away": "home"
+        },
+        {
+          "opponent": "lac",
+          "result": "L",
+          "score": "18-41",
+          "home_away": "home"
+        },
+        {
+          "opponent": "cle",
+          "result": "W",
+          "score": "16-13",
+          "home_away": "away"
+        },
+        {
+          "opponent": "den",
+          "result": "L",
+          "score": "24-38",
+          "home_away": "away"
+        }
+      ]
+    },
+    {
+      "id": "2026-W17-chi-det",
+      "kickoff_utc": "2027-01-03T21:25:00Z",
+      "home": {
+        "team": "Chicago Bears",
+        "slug": "chi",
+        "record": "12-3",
+        "streak": "W1"
+      },
+      "away": {
+        "team": "Detroit Lions",
+        "slug": "det",
+        "record": "12-3",
+        "streak": "W4"
+      },
+      "prediction": {
+        "home_win_prob": 0.5811,
+        "away_win_prob": 0.4189,
+        "favored": "home",
+        "home_last5_win_rate": 0.8,
+        "away_last5_win_rate": 0.8,
+        "diff": 0.0,
+        "model": "logistic_v1 (0.3271 + 1.8526 * diff)"
+      },
+      "odds": null,
+      "last5_home": [
+        {
+          "opponent": "gb",
+          "result": "W",
+          "score": "21-19",
+          "home_away": "home"
+        },
+        {
+          "opponent": "buf",
+          "result": "L",
+          "score": "28-34",
+          "home_away": "away"
+        },
+        {
+          "opponent": "mia",
+          "result": "W",
+          "score": "29-23",
+          "home_away": "away"
+        },
+        {
+          "opponent": "jax",
+          "result": "W",
+          "score": "27-9",
+          "home_away": "home"
+        },
+        {
+          "opponent": "det",
+          "result": "W",
+          "score": "39-35",
+          "home_away": "away"
+        }
+      ],
+      "last5_away": [
+        {
+          "opponent": "nyg",
+          "result": "W",
+          "score": "17-10",
+          "home_away": "home"
+        },
+        {
+          "opponent": "min",
+          "result": "W",
+          "score": "27-24",
+          "home_away": "away"
+        },
+        {
+          "opponent": "ten",
+          "result": "W",
+          "score": "31-24",
+          "home_away": "home"
+        },
+        {
+          "opponent": "atl",
+          "result": "W",
+          "score": "20-12",
+          "home_away": "away"
+        },
+        {
+          "opponent": "chi",
+          "result": "L",
+          "score": "35-39",
+          "home_away": "home"
+        }
+      ]
+    },
+    {
+      "id": "2026-W17-sf-phi",
+      "kickoff_utc": "2027-01-03T21:25:00Z",
+      "home": {
+        "team": "San Francisco 49ers",
+        "slug": "sf",
+        "record": "13-2",
+        "streak": "L1"
+      },
+      "away": {
+        "team": "Philadelphia Eagles",
+        "slug": "phi",
+        "record": "4-11",
+        "streak": "L4"
+      },
+      "prediction": {
+        "home_win_prob": 0.8082,
+        "away_win_prob": 0.1918,
+        "favored": "home",
+        "home_last5_win_rate": 0.8,
+        "away_last5_win_rate": 0.2,
+        "diff": 0.6,
+        "model": "logistic_v1 (0.3271 + 1.8526 * diff)"
+      },
+      "odds": null,
+      "last5_home": [
+        {
+          "opponent": "kc",
+          "result": "L",
+          "score": "9-20",
+          "home_away": "away"
+        },
+        {
+          "opponent": "lac",
+          "result": "W",
+          "score": "31-21",
+          "home_away": "away"
+        },
+        {
+          "opponent": "lar",
+          "result": "W",
+          "score": "27-12",
+          "home_away": "home"
+        },
+        {
+          "opponent": "nyg",
+          "result": "W",
+          "score": "33-23",
+          "home_away": "away"
+        },
+        {
+          "opponent": "sea",
+          "result": "W",
+          "score": "20-17",
+          "home_away": "home"
+        }
+      ],
+      "last5_away": [
+        {
+          "opponent": "hou",
+          "result": "L",
+          "score": "13-17",
+          "home_away": "home"
+        },
+        {
+          "opponent": "sea",
+          "result": "L",
+          "score": "17-25",
+          "home_away": "home"
+        },
+        {
+          "opponent": "ind",
+          "result": "L",
+          "score": "0-27",
+          "home_away": "home"
+        },
+        {
+          "opponent": "ari",
+          "result": "L",
+          "score": "38-39",
+          "home_away": "away"
+        },
+        {
+          "opponent": "dal",
+          "result": "W",
+          "score": "39-38",
+          "home_away": "away"
+        }
+      ]
+    },
+    {
+      "id": "2026-W17-ne-den",
+      "kickoff_utc": "2027-01-04T01:20:00Z",
+      "home": {
+        "team": "New England Patriots",
+        "slug": "ne",
+        "record": "8-7",
+        "streak": "L1"
+      },
+      "away": {
+        "team": "Denver Broncos",
+        "slug": "den",
+        "record": "11-4",
+        "streak": "L1"
+      },
+      "prediction": {
+        "home_win_prob": 0.5811,
+        "away_win_prob": 0.4189,
+        "favored": "home",
+        "home_last5_win_rate": 0.6,
+        "away_last5_win_rate": 0.6,
+        "diff": 0.0,
+        "model": "logistic_v1 (0.3271 + 1.8526 * diff)"
+      },
+      "odds": null,
+      "last5_home": [
+        {
+          "opponent": "nyj",
+          "result": "L",
+          "score": "0-34",
+          "home_away": "away"
+        },
+        {
+          "opponent": "kc",
+          "result": "W",
+          "score": "23-20",
+          "home_away": "away"
+        },
+        {
+          "opponent": "min",
+          "result": "L",
+          "score": "9-10",
+          "home_away": "home"
+        },
+        {
+          "opponent": "buf",
+          "result": "W",
+          "score": "26-24",
+          "home_away": "home"
+        },
+        {
+          "opponent": "lac",
+          "result": "W",
+          "score": "35-10",
+          "home_away": "away"
+        }
+      ],
+      "last5_away": [
+        {
+          "opponent": "buf",
+          "result": "L",
+          "score": "20-24",
+          "home_away": "home"
+        },
+        {
+          "opponent": "lv",
+          "result": "W",
+          "score": "31-30",
+          "home_away": "away"
+        },
+        {
+          "opponent": "nyj",
+          "result": "W",
+          "score": "24-22",
+          "home_away": "away"
+        },
+        {
+          "opponent": "mia",
+          "result": "W",
+          "score": "41-10",
+          "home_away": "home"
+        },
+        {
+          "opponent": "pit",
+          "result": "L",
+          "score": "5-27",
+          "home_away": "away"
+        }
+      ]
+    },
+    {
+      "id": "2026-W17-gb-hou",
+      "kickoff_utc": "2027-01-05T01:15:00Z",
+      "home": {
+        "team": "Green Bay Packers",
+        "slug": "gb",
+        "record": "8-7",
+        "streak": "L1"
+      },
+      "away": {
+        "team": "Houston Texans",
+        "slug": "hou",
+        "record": "6-9",
+        "streak": "W1"
+      },
+      "prediction": {
+        "home_win_prob": 0.5811,
+        "away_win_prob": 0.4189,
+        "favored": "home",
+        "home_last5_win_rate": 0.4,
+        "away_last5_win_rate": 0.4,
+        "diff": 0.0,
+        "model": "logistic_v1 (0.3271 + 1.8526 * diff)"
+      },
+      "odds": null,
+      "last5_home": [
+        {
+          "opponent": "chi",
+          "result": "L",
+          "score": "19-21",
+          "home_away": "away"
+        },
+        {
+          "opponent": "mia",
+          "result": "W",
+          "score": "28-7",
+          "home_away": "home"
+        },
+        {
+          "opponent": "buf",
+          "result": "L",
+          "score": "37-40",
+          "home_away": "home"
+        },
+        {
+          "opponent": "no",
+          "result": "W",
+          "score": "33-20",
+          "home_away": "away"
+        },
+        {
+          "opponent": "lar",
+          "result": "L",
+          "score": "13-26",
+          "home_away": "away"
+        }
+      ],
+      "last5_away": [
+        {
+          "opponent": "phi",
+          "result": "W",
+          "score": "17-13",
+          "home_away": "away"
+        },
+        {
+          "opponent": "jax",
+          "result": "L",
+          "score": "10-16",
+          "home_away": "home"
+        },
+        {
+          "opponent": "wsh",
+          "result": "L",
+          "score": "19-22",
+          "home_away": "away"
+        },
+        {
+          "opponent": "pit",
+          "result": "L",
+          "score": "10-13",
+          "home_away": "away"
+        },
+        {
+          "opponent": "bal",
+          "result": "W",
+          "score": "26-23",
+          "home_away": "home"
+        }
+      ]
+    }
+  ]
+}

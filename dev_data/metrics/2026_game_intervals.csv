@@ -411,3 +411,35 @@ week,date,team,opponent,previous_game_date,days_between_games,rest_period
 15,2026-12-20,Indianapolis Colts,Tennessee Titans,2026-12-13,7,regular rest
 15,2026-12-21,New England Patriots,Kansas City Chiefs,2026-12-10,11,more rest
 15,2026-12-21,Kansas City Chiefs,New England Patriots,2026-12-13,8,regular rest
+16,2026-12-24,Houston Texans,Philadelphia Eagles,2026-12-20,4,limited rest
+16,2026-12-24,Philadelphia Eagles,Houston Texans,2026-12-19,5,limited rest
+16,2026-12-25,Buffalo Bills,Denver Broncos,2026-12-19,6,regular rest
+16,2026-12-25,Denver Broncos,Buffalo Bills,2026-12-20,5,limited rest
+16,2026-12-25,Chicago Bears,Green Bay Packers,2026-12-19,6,regular rest
+16,2026-12-25,Green Bay Packers,Chicago Bears,2026-12-20,5,limited rest
+16,2026-12-25,Seattle Seahawks,Los Angeles Rams,2026-12-19,6,regular rest
+16,2026-12-25,Los Angeles Rams,Seattle Seahawks,2026-12-20,5,limited rest
+16,2026-12-26,Cincinnati Bengals,Indianapolis Colts,2026-12-20,6,regular rest
+16,2026-12-26,Indianapolis Colts,Cincinnati Bengals,2026-12-20,6,regular rest
+16,2026-12-26,Washington Commanders,Minnesota Vikings,2026-12-20,6,regular rest
+16,2026-12-26,Minnesota Vikings,Washington Commanders,2026-12-20,6,regular rest
+16,2026-12-27,Baltimore Ravens,Cleveland Browns,2026-12-13,14,excessive rest
+16,2026-12-27,Cleveland Browns,Baltimore Ravens,2026-12-20,7,regular rest
+16,2026-12-27,Carolina Panthers,Pittsburgh Steelers,2026-12-20,7,regular rest
+16,2026-12-27,Pittsburgh Steelers,Carolina Panthers,2026-12-14,13,excessive rest
+16,2026-12-27,Jacksonville Jaguars,Dallas Cowboys,2026-12-20,7,regular rest
+16,2026-12-27,Dallas Cowboys,Jacksonville Jaguars,2026-12-20,7,regular rest
+16,2026-12-27,Kansas City Chiefs,San Francisco 49ers,2026-12-21,6,regular rest
+16,2026-12-27,San Francisco 49ers,Kansas City Chiefs,2026-12-17,10,more rest
+16,2026-12-27,Las Vegas Raiders,Tennessee Titans,2026-12-20,7,regular rest
+16,2026-12-27,Tennessee Titans,Las Vegas Raiders,2026-12-20,7,regular rest
+16,2026-12-27,Los Angeles Chargers,Miami Dolphins,2026-12-17,10,more rest
+16,2026-12-27,Miami Dolphins,Los Angeles Chargers,2026-12-20,7,regular rest
+16,2026-12-27,New Orleans Saints,Arizona Cardinals,2026-12-20,7,regular rest
+16,2026-12-27,Arizona Cardinals,New Orleans Saints,2026-12-20,7,regular rest
+16,2026-12-27,New York Jets,New England Patriots,2026-12-20,7,regular rest
+16,2026-12-27,New England Patriots,New York Jets,2026-12-21,6,regular rest
+16,2026-12-27,Tampa Bay Buccaneers,Atlanta Falcons,2026-12-20,7,regular rest
+16,2026-12-27,Atlanta Falcons,Tampa Bay Buccaneers,2026-12-20,7,regular rest
+16,2026-12-28,Detroit Lions,New York Giants,2026-12-20,8,regular rest
+16,2026-12-28,New York Giants,Detroit Lions,2026-12-20,8,regular rest
